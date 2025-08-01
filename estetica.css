@@ -1,0 +1,550 @@
+/* Tipografías elegantes y modernas */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap');
+
+/* Colores principales */
+:root {
+    --rosa-suave: #eec9d2;
+    --dorado-mate: #bfa45d;
+    --gris-oscuro: #333333;
+    --fondo-suave: #fdfaf7;
+    --blanco: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--gris-oscuro);
+    margin: 0;
+    padding: 0;
+    background-color: var(--fondo-suave,#fdfaf7); /* Asegura que el body use el color de fondo suave */
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-image: url('./images.jgp/fondo-marmol.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 100%;
+}
+
+.titulo {
+    font-size: 4rem;
+    font-family: 'Dancing Script', cursive;
+    color: var(--gris-oscuro);
+    margin-top: 1rem;
+}
+
+.subtitulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--dorado-mate);
+    margin-top: 0.5rem;
+}
+
+.nav {
+display: flex;
+justify-content: center;
+gap: 2rem;
+padding: 1rem 0;
+background-color: var(--rosa-suave);
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+position: sticky;
+top: 0;
+z-index: 80;
+}
+
+.nav div {
+display: flex;
+}
+
+.nav a {
+text-decoration: none;
+font-weight: 600;
+color: var(--gris-oscuro);
+font-size: 1.1rem;
+padding: 0.5rem 1rem;
+border-radius: 8px;
+transition: background-color 0.2s ease;
+}
+
+.nav a:hover {
+background-color: var(--rosa-suave);
+}
+.seccion {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+    text-align: center;
+    border-radius: 8px;
+}
+#sobre-mi,
+#servicios,
+#contacto,
+#galery,
+  #informacion-util{
+  scroll-margin-top: 150px; /* evita que el nav tape los títulos */
+}
+
+.seccion-titulo {
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+    color: var(--gris-oscuro);
+    margin-bottom: 40px
+  
+}
+.slider-galeria {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: var(--blanco); /* Fondo del slider */
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    /* Este transform se controla con JavaScript */
+}
+
+.slide {
+    min-width: 100%;
+    height: 450px; /* Altura fija para las imágenes del slider */
+    object-fit: cover;
+    display: none; /* Oculta todas las diapositivas por defecto */
+}
+
+.slide.activo {
+    display: block; /* Muestra solo la diapositiva activa */
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: var(--blanco); /* Botones blancos */
+    font-weight: bold;
+    font-size: 20px;
+    transition: 0.6s ease;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente oscuro */
+    border: none;
+    user-select: none;
+    z-index: 10; /* Asegura que estén sobre las imágenes */
+}
+
+.prev {
+    left: 0;
+    border-radius: 0 3px 3px 0
+}
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px; /* Bordes redondeados solo a la izquierda */
+}
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.cards-serv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+    padding: 2rem 1rem;
+}
+
+.card-serv {
+    display: flex;
+    gap: 1rem;
+    background-image: url('./images.jpg/fondo-rosa.jpg'); 
+    background-size: cover;
+    background-position: center;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.card-serv img {
+    width: 130px;
+    height: 130px;
+    border-radius: 8px;
+    object-fit: cover; 
+}
+
+.card-serv:hover {
+    transform: scale(1.02);
+}
+
+.card-serv h3 {
+    font-size: 1.3rem;
+    font-family: 'Playfair Display', serif;
+    color: var(--gris-oscuro);
+    margin: 0 0 0.5rem 0;
+}
+
+.card-serv p {
+    margin: 0;
+    font-size: 1rem;
+    color: #555;
+    font-family: 'Poppins', sans-serif;
+}
+.separador{
+  display:flex;
+  align-items: center;
+  width:80%;
+  margin: 50px auto;
+}
+.line {
+    flex-grow:1;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--dorado-mate), transparent);
+}
+.circule{
+  border-radius:50%;
+  background-color: var(--dorado-mate);
+  margin: 0 5px;
+}
+.circule.small{
+  width: 10px;
+  height: 10px;
+}
+.circule.medium{
+  width: 20px;
+  height: 20px;
+}
+/* Contenedor de los botones de contacto */
+.redes {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.btn-contacto a {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 40px auto;
+  width: 80%;
+  max-width: 200px;;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 8px 10px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  background-color: #f0f0f0; /* color de fondo neutro por defecto */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: #333; /* color del texto */
+}
+
+/* WhatsApp */
+.btn-contacto a[href*="wa.me"] {
+  background-color: #25D366;
+}
+
+.btn-contacto a[href*="wa.me"] span {
+  color: white;
+}
+
+.btn-contacto a[href*="wa.me"] i {
+  color: white;
+}
+/* Instagram */
+.btn-contacto a[href*="instagram.com"] {
+  background-color: #E1306C;
+}
+
+.btn-contacto a[href*="instagram.com"] span {
+  color: white;
+}
+
+.btn-contacto a[href*="instagram.com"] i {
+  color: white;
+}
+
+/* Hover */
+.btn-contacto a:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Íconos */
+.btn-contacto i {
+  font-size: 1.5rem;
+}
+
+/* Estilos del formulario de contacto */
+.form-contacto {
+    display: flex;
+    flex-direction: column; /* Organiza los elementos en columna */
+    align-items: center;
+    gap: 20px; /* Espacio entre los campos del formulario */
+    max-width: 600px; /* Ancho máximo del formulario */
+    margin: 0 auto; /* Centra el formulario */
+    padding: 30px;
+    background-image: url('./images.jpg/fondo-rosa.jpg');
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Sombra más pronunciada para el formulario */
+    text-align: left; /* Alinea el texto del formulario a la izquierda */
+}
+
+.form-contacto input,
+.form-contacto textarea {
+    width: 80%; /* Ocupa todo el ancho del formulario */
+    padding: 12px 15px;
+    border: 1px solid #ddd; /* Borde suave */
+    border-radius: 8px; /* Bordes redondeados para los campos */
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: var(--gris-oscuro);
+    background-color: #fcfcfc; /* Un fondo muy claro para los campos */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-contacto input:focus,
+.form-contacto textarea:focus {
+    border-color: var(--dorado-mate); /* Borde dorado al enfocar */
+    outline: none; /* Elimina el contorno por defecto del navegador */
+    box-shadow: 0 0 0 3px rgba(191, 164, 93, 0.2); /* Sombra suave para enfoque */
+}
+
+.form-contacto textarea {
+    resize: vertical; /* Permite redimensionar solo verticalmente */
+    min-height: 120px; /* Altura mínima del área de texto */
+}
+
+/* Estilo para el botón de enviar del formulario */
+.btn-enviar {
+    background-color: var(--dorado-mate);
+    color: var(--blanco);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 14px 30px; /* Ajusta el padding del botón de enviar */
+    border-radius: 30px;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    align-self: center; /* Centra el botón en el formulario */
+    width: auto; /* Ancho automático basado en el contenido */
+}
+
+.btn-enviar:hover {
+    background-color: #cda24a; /* Un dorado ligeramente más oscuro al pasar el ratón */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.gracias {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: aparecer 1s ease forwards;
+  animation-delay: 0.5s;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: var(--gris-oscuro);
+  margin: 3rem auto 2rem;
+  max-width: 700px;
+  text-align: center;
+  font-style: italic;
+  line-height: 1.6;
+  padding: 0 1rem;
+}
+
+.gracias::before {
+  content: "✧";
+  display: block;
+  font-size: 1.5rem;
+  color: var(--rosa-principal, #E1306C);
+  margin-bottom: 0.5rem;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.boton-arriba {
+  display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: var(--dorado-mate);
+    font-size: 2rem;
+    border-radius: 5%;
+    z-index: 100;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boton-arriba:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
+.footer {
+    text-align: center;
+    font-size: 1rem;
+    color: #333;
+    padding: 1rem;
+    background-image: url('./images.jpg/fondo-marmol.jpg');
+    margin-top: 2rem; /* Espacio superior */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.05); /* Sombra superior */
+}
+.acordeon details {
+border: 1px solid var(--dorado-mate, #d4af37);
+border-radius: 0.5rem;
+margin-bottom: 1rem;
+ align-items:  center;
+  max-width: 600px;
+margin: 12px auto;
+padding: 8px;
+overflow: hidden;
+box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.acordeon summary {
+   background-image: url('./images.jpg/fondo-rosa.jpg');
+  background-size: cover;
+  background-position: center;
+  color: var(--gris-oscuro, #333);
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 1rem;
+   list-style: none;
+  }
+  
+.acordeon details p{
+  padding:1rem;
+  margin:0;
+  background-color: var(--fondo-rosa, #eec9d2);
+}
+
+.acordeon summary::-webkit-details-marker {
+  display: none;
+}
+
+.acordeon summary::after {
+  content: "➕";
+  float: right;
+  transition: transform 0.3s ease;
+}
+
+.acordeon details[open] summary::after {
+  content: "➖";
+  transform: rotate(180deg);
+}
+/* Responsive */
+@media (max-width: 768px) {
+    .titulo {
+        font-size: 3rem; /* Ajuste para móviles */
+    }
+    .seccion-titulo {
+        font-size: 2em;
+    }
+    .cards-serv {
+        grid-template-columns: 1fr;
+    }
+    .card-serv {
+        flex-direction: column;
+        text-align: center;
+    }
+    .card-serv img {
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+    }
+    .btn { 
+        justify-content: center;
+    }
+    .slide {
+        height: 350px; 
+    }
+    .prev, .next {
+        font-size: 16px;
+        padding: 10px;
+    }
+        .btn {
+        width: 80%;
+        max-width: 200px; 
+    }
+    .form-contacto {
+        padding: 20px;
+    }
+    .form-contacto input,
+    .form-contacto textarea,
+    .btn-enviar {
+        font-size: 0.95rem;
+    }
+    .nav {
+        /* Permite que los elementos pasen a una nueva línea si no caben */
+        flex-wrap:wrap; 
+        /* Distribuye los elementos con espacio entre ellos */
+        justify-content: space-around;
+        /* Reduce el espacio entre los ítems */
+        gap: 0.5rem;
+        /* Asegura que el contenedor ocupe todo el ancho */
+        width: 100%;
+        /* Centra el texto de los enlaces */
+        text-align: center;
+    }
+
+    .nav a {
+        /* Reduce el padding para que los enlaces ocupen menos espacio */
+        padding: 0.4rem 0.8rem;
+        /* Ajusta el tamaño de la fuente para que quepa mejor */
+        font-size: 0.9rem;
+    }
+
+    /* Opcional: Si quieres que cada enlace ocupe su propia "celda" */
+    .nav div {
+        display: block; /* Vuelve a un comportamiento de bloque para los div */
+        margin-bottom: 0.5rem; /* Agrega un pequeño margen abajo para separarlos */
+        flex-basis: 45%; /* Cada ítem ocupa casi la mitad de la pantalla */
+    }
+    
+}
+
+
+
+@media (max-width: 480px) {
+    .titulo {
+        font-size: 2.5rem;
+    }
+    .subtitulo {
+        font-size: 1.1rem;
+    }
+    .seccion-titulo {
+        font-size: 1.8em;
+    }
+    nav a {
+font-size: 1rem;
+padding: 0.4rem 0.8rem;
+}
+    .slide {
+        height: 250px; /* Altura aún menor para móviles */
+    }
+        .btn {
+        width: 90%; /* Aún más ancho para móviles */
+    }
+    .form-contacto {
+        padding: 15px; /* Menor padding */
+        margin: 0 10px; /* Margen lateral para no pegar a los bordes */
+    }
+}
